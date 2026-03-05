@@ -11,9 +11,9 @@ export default function ContactPage() {
         <div className="rounded-3xl border border-black/10 bg-white/70 p-6 backdrop-blur-xl shadow-sm">
           <h2 className="text-lg font-semibold">Контактная информация</h2>
           <div className="mt-4 space-y-2 text-sm text-black/70">
-            <div>📞 Телефон: +7 (999) 123-45-67</div>
-            <div>✉️ Email: info@company.ru</div>
-            <div>📍 Адрес: Москва, Россия</div>
+            <div>Телефон: +7 (999) 123-45-67</div>
+            <div>Email: info@company.ru</div>
+            <div>Адрес: Москва, Россия</div>
             <div className="pt-2">
               <span className="font-semibold text-black">График:</span>{" "}
               Пн–Пт 10:00–19:00
