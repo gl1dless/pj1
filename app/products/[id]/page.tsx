@@ -2,6 +2,10 @@ import Link from "next/link";
 import Image from "next/image";
 import { products } from "../../data/products";
 
+export function generateStaticParams() {
+  return products.map((p) => ({ id: String(p.id) }));
+}
+
 function money(n: number) {
   return new Intl.NumberFormat("en-US", {
     style: "currency",
